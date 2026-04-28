@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gulamajji Bhargav | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav>
+        <div class="logo">GB.</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <p class="greeting hidden">Hello, I am</p>
+            <h1 class="name hidden">Gulamajji <span class="gradient-text">Bhargav</span></h1>
+            <h2 class="role hidden">Computer Science Student & Developer</h2>
+            <div class="cta-buttons hidden">
+                <a href="#projects" class="btn primary">View My Work</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+        </div>
+        <div class="background-elements">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <h2 class="section-title hidden">About Me</h2>
+        <div class="about-content hidden">
+            <div class="about-text glass-card">
+                <p>Enthusiastic Computer Science Engineering student with strong problem-solving abilities and a collaborative mindset. Proven team player with achievements in Hackathon and Ideathon events, showcasing creativity and technical aptitude. Eager to gain hands-on experience in the IT industry and apply skills to real-world projects.</p>
+                <div class="education-highlight" style="margin-top: 1.5rem; display: flex; align-items: center; gap: 1rem;">
+                    <i class="fa-solid fa-graduation-cap highlight-icon" style="margin:0; font-size: 2rem;"></i>
+                    <div>
+                        <h4 style="color: var(--accent-2)">B.Tech – Computer Science and Engineering</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">2023 – 2027 | CGPA: 8.33</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2 class="section-title hidden">My Skills</h2>
+        <div class="skills-container hidden">
+            <div class="skill-category glass-card">
+                <h3><i class="fa-solid fa-code"></i> Programming</h3>
+                <div class="tags">
+                    <span class="tag">C</span>
+                    <span class="tag">Java</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+            </div>
+            <div class="skill-category glass-card">
+                <h3><i class="fa-solid fa-globe"></i> Web Dev</h3>
+                <div class="tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">React</span>
+                    <span class="tag">MySQL</span>
+                </div>
+            </div>
+            <div class="skill-category glass-card">
+                <h3><i class="fa-solid fa-toolbox"></i> Tools</h3>
+                <div class="tags">
+                    <span class="tag">Git</span>
+                    <span class="tag">GitHub</span>
+                    <span class="tag">VS Code</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <h2 class="section-title hidden">Experience</h2>
+        <div class="timeline hidden">
+            <div class="timeline-item glass-card">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3 style="color: var(--accent-1)">Project Intern</h3>
+                    <h4>Between Breaks</h4>
+                    <span class="date">2025</span>
+                    <ul>
+                        <li>Gained exposure to real-world product thinking, validation, and early-stage development processes.</li>
+                        <li>Worked under mentor guidance on developing a product idea and refining its technical direction.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title hidden">Featured Projects</h2>
+        <div class="projects-grid hidden">
+            <div class="project-card glass-card">
+                <div class="project-content">
+                    <h3>RealDeal</h3>
+                    <p class="subtitle">Fake Product Detection Extension</p>
+                    <p>Built a Chrome extension that detects fake products using web scraping, DOM parsing, and seller-authenticity checks. Applied ML + NLP models to analyze customer reviews and identify fraud patterns.</p>
+                    <div class="tags">
+                        <span class="tag">Web Scraping</span>
+                        <span class="tag">NLP</span>
+                        <span class="tag">ML</span>
+                        <span class="tag">Chrome API</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card glass-card">
+                <div class="project-content">
+                    <h3>AI-Based Internship Engine</h3>
+                    <p class="subtitle">PM Portal</p>
+                    <p>Built a hybrid recommendation engine using rule-based filters and semantic matching to rank best-fit internships. Enabled multilingual support and NLP-based resume parsing for better accessibility.</p>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">NLP</span>
+                        <span class="tag">ML</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="awards" class="section">
+        <h2 class="section-title hidden">Awards & Achievements</h2>
+        <div class="awards-grid hidden">
+            <div class="award-card glass-card">
+                <i class="fa-solid fa-trophy highlight-icon"></i>
+                <h3>Pitchathon Winner</h3>
+                <p>ANITS Gen-E Summit (earned internship opportunity)</p>
+            </div>
+            <div class="award-card glass-card">
+                <i class="fa-solid fa-medal highlight-icon"></i>
+                <h3>Ideathon Winner</h3>
+                <p>Andhra University (recognized for high-impact solution)</p>
+            </div>
+            <div class="award-card glass-card">
+                <i class="fa-solid fa-crown highlight-icon"></i>
+                <h3>Smart India Hackathon</h3>
+                <p>Top 1 winner in department-wise internal hackathon</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="section footer">
+        <h2 class="section-title hidden">Let's Connect</h2>
+        <div class="contact-container hidden">
+            <div class="contact-links glass-card">
+                <a href="mailto:gulamajjibhargav219@gmail.com" class="contact-link">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>gulamajjibhargav219@gmail.com</span>
+                </a>
+                <a href="tel:6302445252" class="contact-link">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>6302445252</span>
+                </a>
+                <a href="https://www.linkedin.com/in/bhargav-gulamajji" target="_blank" class="contact-link">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span>LinkedIn Profile</span>
+                </a>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Gulamajji Bhargav. Designed with ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
